@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "streamcraft",
+  "version": "${version}",
+  "name": "StreamCraft",
+  "description": "Lets Twitch chat affect the game with channel points.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.twitchpoints.TwitchPoints"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
