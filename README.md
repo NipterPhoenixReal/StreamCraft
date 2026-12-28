@@ -1,4 +1,4 @@
-# StreamCraft# 🌲 StreamCraft
+# 🌲 StreamCraft
 
 **Break the Game, Not the Community.**
 
